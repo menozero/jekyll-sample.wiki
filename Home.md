@@ -23,3 +23,6 @@ Deploy:
 - [ ] Netlify
 - [X] CloudCannon
 - [ ] ~~Bitbucket~~ see http://isti.bitbucket.org/2012/04/01/jekyll-on-bitbucket.html and https://bitbucket.org/isti/jekyll-site
+- [ ] Heroku
+- [ ] Amazon AWS 
+S3
