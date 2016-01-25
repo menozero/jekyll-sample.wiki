@@ -16,3 +16,10 @@ TODO:
 - sitemap?
 - favicon
 - Yes. Everything...
+
+Deploy:
+- [X] GitHub Pages
+- [X] GitLab Pages
+- [ ] Netlify
+- [ ] CloudCannon
+
