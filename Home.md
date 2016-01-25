@@ -21,5 +21,5 @@ Deploy:
 - [X] GitHub Pages
 - [X] GitLab Pages
 - [ ] Netlify
-- [ ] CloudCannon
-
+- [X] CloudCannon
+- [ ] ~Bitbucket~ see http://isti.bitbucket.org/2012/04/01/jekyll-on-bitbucket.html and https://bitbucket.org/isti/jekyll-site
